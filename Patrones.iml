@@ -1,0 +1,29 @@
+package App;
+
+public abstract class Vehiculo {
+    protected String marca;
+    protected String modelo;
+    protected double precio;
+
+    public Vehiculo(String marca, String modelo, double precio) {
+        this.marca = marca;
+        this.modelo = modelo;
+        this.precio = precio;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+
+    public void mostrarInfo() {
+        System.out.println(marca + " " + modelo + " - Precio: " + precio);
+    }
+}

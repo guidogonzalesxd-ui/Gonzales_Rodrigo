@@ -1,0 +1,41 @@
+package App;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Pedido {
+    private String cliente;
+    private String tipoOperacion; // "VENTA" o "ARRIENDO"
+    private List<Vehiculo> vehiculos = new ArrayList<>();
+
+    public Pedido(String cliente) {
+        this.cliente = cliente;
+    }
+
+    public void setTipoOperacion(String tipoOperacion) {
+        this.tipoOperacion = tipoOperacion;
+    }
+
+    public String getTipoOperacion() {
+        return tipoOperacion;
+    }
+
+    public String getCliente() {
+        return cliente;
+    }
+
+    public void agregarVehiculo(Vehiculo v) {
+        vehiculos.add(v);
+    }
+
+    public List<Vehiculo> getVehiculos() {
+        return vehiculos;
+    }
+
+    public void mostrarPedido() {
+        System.out.println("Cliente: " + cliente + " [" + tipoOperacion + "]");
+        for (Vehiculo v : vehiculos) {
+            v.mostrarInfo();
+        }
+    }
+}
